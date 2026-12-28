@@ -1,0 +1,194 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"glm-5.3","messages":[{"role":"user","content":"Who created
+        the programming language Ruby?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:34 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '54'
+      X-Ratelimit-Remaining-Tokens:
+      - '998073'
+      X-Request-Id:
+      - chatcmpl-c0f9262e40cb44a79a4d55e0b91c096b
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AmcAMn6nAmHlEqRO3wEdjRk4W%2FGOve%2B1Nc9uwyOpdGUoj0p0KMyi4XWH8ob1r9c97C0tHfo3r%2FgAEv%2BksMhf58gcMX3o4ZEBZKQE4Iw7DRlXTkIW7nhuN0zwf2RT6WF0vCS8%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d9568afb9d7c2-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJpZCI6ImNoYXRjbXBsLWMwZjkyNjJlNDBjYjQ0YTc5YTRkNTVlMGI5MWMwOTZiIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwiY3JlYXRlZCI6MTc5ODQyOTY0NywibW9kZWwiOiJnbG0tNS4zIiwiY2hvaWNlcyI6W3siaW5kZXgiOjAsIm1lc3NhZ2UiOnsicm9sZSI6ImFzc2lzdGFudCIsImNvbnRlbnQiOiJSdWJ5IHdhcyBjcmVhdGVkIGJ5ICoqWXVraWhpcm8gTWF0c3Vtb3RvKiosIGEgSmFwYW5lc2Ugc29mdHdhcmUgZGV2ZWxvcGVyIGNvbW1vbmx5IGtub3duIGFzIFwiTWF0ei5cIiBIZSByZWxlYXNlZCB0aGUgZmlyc3QgdmVyc2lvbiBvZiBSdWJ5IGluIDE5OTUuXG5cbk1hdHN1bW90byBkZXNpZ25lZCBSdWJ5IHdpdGggYW4gZW1waGFzaXMgb24gcHJvZ3JhbW1lciBoYXBwaW5lc3MgYW5kIHByb2R1Y3Rpdml0eSwgYmxlbmRpbmcgaGlzIGZhdm9yaXRlIGZlYXR1cmVzIGZyb20gbGFuZ3VhZ2VzIGxpa2UgUGVybCwgU21hbGx0YWxrLCBhbmQgTGlzcC4gSGUgZmFtb3VzbHkgc3RhdGVkIHRoYXQgaGlzIGdvYWwgd2FzIHRvIG1ha2UgUnVieSBcIm5hdHVyYWwsIG5vdCBzaW1wbGUsXCIgYW5kIHRvIG1pbmltaXplIHRoZSBhbW91bnQgb2YgXCJzdXJwcmlzZVwiIHByb2dyYW1tZXJzIGV4cGVyaWVuY2Ugd2hlbiB1c2luZyBpdC5cblxuRnVuIGZhY3Q6IHdoaWxlIFJ1YnkgZ2FpbmVkIHBvcHVsYXJpdHkgaW4gSmFwYW4gZWFybHkgb24sIGl0IGJlY2FtZSB3aWRlbHkga25vd24gaW50ZXJuYXRpb25hbGx5IGxhcmdlbHkgdGhhbmtzIHRvIFJ1Ynkgb24gUmFpbHMsIHRoZSB3ZWIgZnJhbWV3b3JrIGNyZWF0ZWQgYnkgRGF2aWQgSGVpbmVtZWllciBIYW5zc29uIChESEgpIGluIDIwMDQuIiwicmVhc29uaW5nX2NvbnRlbnQiOiJUaGUgdXNlciBpcyBhc2tpbmcgYSBzaW1wbGUgZmFjdHVhbCBxdWVzdGlvbiBhYm91dCB3aG8gY3JlYXRlZCB0aGUgUnVieSBwcm9ncmFtbWluZyBsYW5ndWFnZS4gVGhpcyBpcyBhIHdlbGwta25vd24gZmFjdCBpbiBwcm9ncmFtbWluZyBoaXN0b3J5LlxuXG5SdWJ5IHdhcyBjcmVhdGVkIGJ5IFl1a2loaXJvIE1hdHN1bW90byAob2Z0ZW4ga25vd24gYXMgXCJNYXR6XCIpLCBhIEphcGFuZXNlIGNvbXB1dGVyIHNjaWVudGlzdC9zb2Z0d2FyZSBkZXZlbG9wZXIuIEhlIHJlbGVhc2VkIHRoZSBmaXJzdCB2ZXJzaW9uIG9mIFJ1YnkgaW4gMTk5NS4gUnVieSB3YXMgZGVzaWduZWQgd2l0aCBhIGZvY3VzIG9uIHByb2dyYW1tZXIgaGFwcGluZXNzIGFuZCBwcm9kdWN0aXZpdHksIGJsZW5kaW5nIGFzcGVjdHMgb2YgUGVybCwgU21hbGx0YWxrLCBhbmQgb3RoZXIgbGFuZ3VhZ2VzLlxuXG5LZXkgZmFjdHM6XG4tIENyZWF0b3I6IFl1a2loaXJvIFwiTWF0elwiIE1hdHN1bW90b1xuLSBGaXJzdCByZWxlYXNlZDogMTk5NVxuLSBCb3JuIGluIEphcGFuLCBkZXZlbG9wZWQgaW4gSmFwYW5cbi0gSW5mbHVlbmNlZCBieSBQZXJsLCBTbWFsbHRhbGssIEVpZmZlbCwgQWRhLCBhbmQgTGlzcFxuLSBSdWJ5IG9uIFJhaWxzICh0aGUgd2ViIGZyYW1ld29yaykgd2FzIGNyZWF0ZWQgbGF0ZXIgYnkgRGF2aWQgSGVpbmVtZWllciBIYW5zc29uIChESEgpLCB3aGljaCBwb3B1bGFyaXplZCBSdWJ5IOKAlCBidXQgdGhhdCdzIGEgZnJhbWV3b3JrLCBub3QgdGhlIGxhbmd1YWdlIGl0c2VsZi4gSSBzaG91bGRuJ3QgY29uZnVzZSB0aGUgdHdvLCBidXQgaXQgbWlnaHQgYmUgd29ydGggYSBicmllZiBtZW50aW9uIGFzIGNvbnRleHQuXG5cblRoZSBxdWVzdGlvbiBpcyBzaW1wbGUgYW5kIGRpcmVjdC4gQSBjb25jaXNlIGFuc3dlciBpcyBhcHByb3ByaWF0ZSBoZXJlLiBJIHNob3VsZCBtZW50aW9uIE1hdHN1bW90bywgaGlzIG5pY2tuYW1lIFwiTWF0eixcIiBhbmQgcGVyaGFwcyB0aGUgeWVhciBhbmQgYSBicmllZiBub3RlIGFib3V0IHRoZSBsYW5ndWFnZSdzIHBoaWxvc29waHkuIEkgc2hvdWxkbid0IG92ZXItZWxhYm9yYXRlIOKAlCB0aGlzIGlzIGEgc2ltcGxlIGZhY3R1YWwgcXVlc3Rpb24uIEEgc2hvcnQgcGFyYWdyYXBoIG9yIGEgY291cGxlIHNlbnRlbmNlcyB3b3VsZCBiZSBpZGVhbC4gTWF5YmUgYSBicmllZiBtZW50aW9uIG9mIGRlc2lnbiBwaGlsb3NvcGh5IHNpbmNlIHRoYXQncyBpbnRlcmVzdGluZyBjb250ZXh0LCBidXQgSSBzaG91bGRuJ3QgcGFkIHRoZSBhbnN3ZXIgZXhjZXNzaXZlbHkuXG5cbkZvcm1hdDogU2hvcnQsIGNvbnZlcnNhdGlvbmFsIHJlc3BvbnNlLiBObyBuZWVkIGZvciBoZWFkZXJzLCBsaXN0cywgb3IgbWFya2Rvd24uIEp1c3QgYSBzZW50ZW5jZSBvciB0d28sIG1heWJlIHRocmVlLiIsInJlYXNvbmluZyI6IlRoZSB1c2VyIGlzIGFza2luZyBhIHNpbXBsZSBmYWN0dWFsIHF1ZXN0aW9uIGFib3V0IHdobyBjcmVhdGVkIHRoZSBSdWJ5IHByb2dyYW1taW5nIGxhbmd1YWdlLiBUaGlzIGlzIGEgd2VsbC1rbm93biBmYWN0IGluIHByb2dyYW1taW5nIGhpc3RvcnkuXG5cblJ1Ynkgd2FzIGNyZWF0ZWQgYnkgWXVraWhpcm8gTWF0c3Vtb3RvIChvZnRlbiBrbm93biBhcyBcIk1hdHpcIiksIGEgSmFwYW5lc2UgY29tcHV0ZXIgc2NpZW50aXN0L3NvZnR3YXJlIGRldmVsb3Blci4gSGUgcmVsZWFzZWQgdGhlIGZpcnN0IHZlcnNpb24gb2YgUnVieSBpbiAxOTk1LiBSdWJ5IHdhcyBkZXNpZ25lZCB3aXRoIGEgZm9jdXMgb24gcHJvZ3JhbW1lciBoYXBwaW5lc3MgYW5kIHByb2R1Y3Rpdml0eSwgYmxlbmRpbmcgYXNwZWN0cyBvZiBQZXJsLCBTbWFsbHRhbGssIGFuZCBvdGhlciBsYW5ndWFnZXMuXG5cbktleSBmYWN0czpcbi0gQ3JlYXRvcjogWXVraWhpcm8gXCJNYXR6XCIgTWF0c3Vtb3RvXG4tIEZpcnN0IHJlbGVhc2VkOiAxOTk1XG4tIEJvcm4gaW4gSmFwYW4sIGRldmVsb3BlZCBpbiBKYXBhblxuLSBJbmZsdWVuY2VkIGJ5IFBlcmwsIFNtYWxsdGFsaywgRWlmZmVsLCBBZGEsIGFuZCBMaXNwXG4tIFJ1Ynkgb24gUmFpbHMgKHRoZSB3ZWIgZnJhbWV3b3JrKSB3YXMgY3JlYXRlZCBsYXRlciBieSBEYXZpZCBIZWluZW1laWVyIEhhbnNzb24gKERISCksIHdoaWNoIHBvcHVsYXJpemVkIFJ1Ynkg4oCUIGJ1dCB0aGF0J3MgYSBmcmFtZXdvcmssIG5vdCB0aGUgbGFuZ3VhZ2UgaXRzZWxmLiBJIHNob3VsZG4ndCBjb25mdXNlIHRoZSB0d28sIGJ1dCBpdCBtaWdodCBiZSB3b3J0aCBhIGJyaWVmIG1lbnRpb24gYXMgY29udGV4dC5cblxuVGhlIHF1ZXN0aW9uIGlzIHNpbXBsZSBhbmQgZGlyZWN0LiBBIGNvbmNpc2UgYW5zd2VyIGlzIGFwcHJvcHJpYXRlIGhlcmUuIEkgc2hvdWxkIG1lbnRpb24gTWF0c3Vtb3RvLCBoaXMgbmlja25hbWUgXCJNYXR6LFwiIGFuZCBwZXJoYXBzIHRoZSB5ZWFyIGFuZCBhIGJyaWVmIG5vdGUgYWJvdXQgdGhlIGxhbmd1YWdlJ3MgcGhpbG9zb3BoeS4gSSBzaG91bGRuJ3Qgb3Zlci1lbGFib3JhdGUg4oCUIHRoaXMgaXMgYSBzaW1wbGUgZmFjdHVhbCBxdWVzdGlvbi4gQSBzaG9ydCBwYXJhZ3JhcGggb3IgYSBjb3VwbGUgc2VudGVuY2VzIHdvdWxkIGJlIGlkZWFsLiBNYXliZSBhIGJyaWVmIG1lbnRpb24gb2YgZGVzaWduIHBoaWxvc29waHkgc2luY2UgdGhhdCdzIGludGVyZXN0aW5nIGNvbnRleHQsIGJ1dCBJIHNob3VsZG4ndCBwYWQgdGhlIGFuc3dlciBleGNlc3NpdmVseS5cblxuRm9ybWF0OiBTaG9ydCwgY29udmVyc2F0aW9uYWwgcmVzcG9uc2UuIE5vIG5lZWQgZm9yIGhlYWRlcnMsIGxpc3RzLCBvciBtYXJrZG93bi4gSnVzdCBhIHNlbnRlbmNlIG9yIHR3bywgbWF5YmUgdGhyZWUuIiwicmVhc29uaW5nX2RldGFpbHMiOlt7InR5cGUiOiJyZWFzb25pbmcudGV4dCIsInRleHQiOiJUaGUgdXNlciBpcyBhc2tpbmcgYSBzaW1wbGUgZmFjdHVhbCBxdWVzdGlvbiBhYm91dCB3aG8gY3JlYXRlZCB0aGUgUnVieSBwcm9ncmFtbWluZyBsYW5ndWFnZS4gVGhpcyBpcyBhIHdlbGwta25vd24gZmFjdCBpbiBwcm9ncmFtbWluZyBoaXN0b3J5LlxuXG5SdWJ5IHdhcyBjcmVhdGVkIGJ5IFl1a2loaXJvIE1hdHN1bW90byAob2Z0ZW4ga25vd24gYXMgXCJNYXR6XCIpLCBhIEphcGFuZXNlIGNvbXB1dGVyIHNjaWVudGlzdC9zb2Z0d2FyZSBkZXZlbG9wZXIuIEhlIHJlbGVhc2VkIHRoZSBmaXJzdCB2ZXJzaW9uIG9mIFJ1YnkgaW4gMTk5NS4gUnVieSB3YXMgZGVzaWduZWQgd2l0aCBhIGZvY3VzIG9uIHByb2dyYW1tZXIgaGFwcGluZXNzIGFuZCBwcm9kdWN0aXZpdHksIGJsZW5kaW5nIGFzcGVjdHMgb2YgUGVybCwgU21hbGx0YWxrLCBhbmQgb3RoZXIgbGFuZ3VhZ2VzLlxuXG5LZXkgZmFjdHM6XG4tIENyZWF0b3I6IFl1a2loaXJvIFwiTWF0elwiIE1hdHN1bW90b1xuLSBGaXJzdCByZWxlYXNlZDogMTk5NVxuLSBCb3JuIGluIEphcGFuLCBkZXZlbG9wZWQgaW4gSmFwYW5cbi0gSW5mbHVlbmNlZCBieSBQZXJsLCBTbWFsbHRhbGssIEVpZmZlbCwgQWRhLCBhbmQgTGlzcFxuLSBSdWJ5IG9uIFJhaWxzICh0aGUgd2ViIGZyYW1ld29yaykgd2FzIGNyZWF0ZWQgbGF0ZXIgYnkgRGF2aWQgSGVpbmVtZWllciBIYW5zc29uIChESEgpLCB3aGljaCBwb3B1bGFyaXplZCBSdWJ5IOKAlCBidXQgdGhhdCdzIGEgZnJhbWV3b3JrLCBub3QgdGhlIGxhbmd1YWdlIGl0c2VsZi4gSSBzaG91bGRuJ3QgY29uZnVzZSB0aGUgdHdvLCBidXQgaXQgbWlnaHQgYmUgd29ydGggYSBicmllZiBtZW50aW9uIGFzIGNvbnRleHQuXG5cblRoZSBxdWVzdGlvbiBpcyBzaW1wbGUgYW5kIGRpcmVjdC4gQSBjb25jaXNlIGFuc3dlciBpcyBhcHByb3ByaWF0ZSBoZXJlLiBJIHNob3VsZCBtZW50aW9uIE1hdHN1bW90bywgaGlzIG5pY2tuYW1lIFwiTWF0eixcIiBhbmQgcGVyaGFwcyB0aGUgeWVhciBhbmQgYSBicmllZiBub3RlIGFib3V0IHRoZSBsYW5ndWFnZSdzIHBoaWxvc29waHkuIEkgc2hvdWxkbid0IG92ZXItZWxhYm9yYXRlIOKAlCB0aGlzIGlzIGEgc2ltcGxlIGZhY3R1YWwgcXVlc3Rpb24uIEEgc2hvcnQgcGFyYWdyYXBoIG9yIGEgY291cGxlIHNlbnRlbmNlcyB3b3VsZCBiZSBpZGVhbC4gTWF5YmUgYSBicmllZiBtZW50aW9uIG9mIGRlc2lnbiBwaGlsb3NvcGh5IHNpbmNlIHRoYXQncyBpbnRlcmVzdGluZyBjb250ZXh0LCBidXQgSSBzaG91bGRuJ3QgcGFkIHRoZSBhbnN3ZXIgZXhjZXNzaXZlbHkuXG5cbkZvcm1hdDogU2hvcnQsIGNvbnZlcnNhdGlvbmFsIHJlc3BvbnNlLiBObyBuZWVkIGZvciBoZWFkZXJzLCBsaXN0cywgb3IgbWFya2Rvd24uIEp1c3QgYSBzZW50ZW5jZSBvciB0d28sIG1heWJlIHRocmVlLiIsImZvcm1hdCI6InVua25vd24iLCJpbmRleCI6MH1dfSwiZmluaXNoX3JlYXNvbiI6InN0b3AiLCJsb2dwcm9icyI6bnVsbH1dLCJ1c2FnZSI6eyJwcm9tcHRfdG9rZW5zIjoxOSwiY29tcGxldGlvbl90b2tlbnMiOjQ1MywidG90YWxfdG9rZW5zIjo0NzIsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfSwiY29tcGxldGlvbl90b2tlbnNfZGV0YWlscyI6eyJyZWFzb25pbmdfdG9rZW5zIjozMTJ9fX0=
+  recorded_at: Mon, 28 Dec 2026 03:47:34 GMT
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"glm-5.3","messages":[{"role":"user","content":"Who created
+        the programming language Ruby?"},{"role":"assistant","content":"Ruby was created
+        by **Yukihiro Matsumoto**, a Japanese software developer commonly known as
+        \"Matz.\" He released the first version of Ruby in 1995.\n\nMatsumoto designed
+        Ruby with an emphasis on programmer happiness and productivity, blending his
+        favorite features from languages like Perl, Smalltalk, and Lisp. He famously
+        stated that his goal was to make Ruby \"natural, not simple,\" and to minimize
+        the amount of \"surprise\" programmers experience when using it.\n\nFun fact:
+        while Ruby gained popularity in Japan early on, it became widely known internationally
+        largely thanks to Ruby on Rails, the web framework created by David Heinemeier
+        Hansson (DHH) in 2004.","reasoning":"The user is asking a simple factual question
+        about who created the Ruby programming language. This is a well-known fact
+        in programming history.\n\nRuby was created by Yukihiro Matsumoto (often known
+        as \"Matz\"), a Japanese computer scientist/software developer. He released
+        the first version of Ruby in 1995. Ruby was designed with a focus on programmer
+        happiness and productivity, blending aspects of Perl, Smalltalk, and other
+        languages.\n\nKey facts:\n- Creator: Yukihiro \"Matz\" Matsumoto\n- First
+        released: 1995\n- Born in Japan, developed in Japan\n- Influenced by Perl,
+        Smalltalk, Eiffel, Ada, and Lisp\n- Ruby on Rails (the web framework) was
+        created later by David Heinemeier Hansson (DHH), which popularized Ruby —
+        but that''s a framework, not the language itself. I shouldn''t confuse the
+        two, but it might be worth a brief mention as context.\n\nThe question is
+        simple and direct. A concise answer is appropriate here. I should mention
+        Matsumoto, his nickname \"Matz,\" and perhaps the year and a brief note about
+        the language''s philosophy. I shouldn''t over-elaborate — this is a simple
+        factual question. A short paragraph or a couple sentences would be ideal.
+        Maybe a brief mention of design philosophy since that''s interesting context,
+        but I shouldn''t pad the answer excessively.\n\nFormat: Short, conversational
+        response. No need for headers, lists, or markdown. Just a sentence or two,
+        maybe three.","reasoning_content":"The user is asking a simple factual question
+        about who created the Ruby programming language. This is a well-known fact
+        in programming history.\n\nRuby was created by Yukihiro Matsumoto (often known
+        as \"Matz\"), a Japanese computer scientist/software developer. He released
+        the first version of Ruby in 1995. Ruby was designed with a focus on programmer
+        happiness and productivity, blending aspects of Perl, Smalltalk, and other
+        languages.\n\nKey facts:\n- Creator: Yukihiro \"Matz\" Matsumoto\n- First
+        released: 1995\n- Born in Japan, developed in Japan\n- Influenced by Perl,
+        Smalltalk, Eiffel, Ada, and Lisp\n- Ruby on Rails (the web framework) was
+        created later by David Heinemeier Hansson (DHH), which popularized Ruby —
+        but that''s a framework, not the language itself. I shouldn''t confuse the
+        two, but it might be worth a brief mention as context.\n\nThe question is
+        simple and direct. A concise answer is appropriate here. I should mention
+        Matsumoto, his nickname \"Matz,\" and perhaps the year and a brief note about
+        the language''s philosophy. I shouldn''t over-elaborate — this is a simple
+        factual question. A short paragraph or a couple sentences would be ideal.
+        Maybe a brief mention of design philosophy since that''s interesting context,
+        but I shouldn''t pad the answer excessively.\n\nFormat: Short, conversational
+        response. No need for headers, lists, or markdown. Just a sentence or two,
+        maybe three."},{"role":"user","content":"What year was Ruby first released?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:42 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '50'
+      X-Ratelimit-Remaining-Tokens:
+      - '996757'
+      X-Request-Id:
+      - chatcmpl-a541635755f14171a17fe7e60a7674fb
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3A47zJST14MjnV3eIgfxNiU3ANGMZ4ViTGYR4s%2BKWaQyXRAr80w2Fj%2BEMy4AqgQQBkRaQBcznkQuaYJln4mhm%2BQZYn5JSW7yiarLg3Bc8cByjV8QNG3vL9ZUXJyByBlOESz9U%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d959d7b4d8f51-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJpZCI6ImNoYXRjbXBsLWE1NDE2MzU3NTVmMTQxNzFhMTdmZTdlNjBhNzY3NGZiIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwiY3JlYXRlZCI6MTc5ODQyOTY1NSwibW9kZWwiOiJnbG0tNS4zIiwiY2hvaWNlcyI6W3siaW5kZXgiOjAsIm1lc3NhZ2UiOnsicm9sZSI6ImFzc2lzdGFudCIsImNvbnRlbnQiOiJSdWJ5IHdhcyBmaXJzdCByZWxlYXNlZCBpbiAqKjE5OTUqKi4gWXVraWhpcm8gTWF0c3Vtb3RvIGJlZ2FuIHdvcmtpbmcgb24gdGhlIGxhbmd1YWdlIGluIDE5OTMsIGFuZCB0aGUgZmlyc3QgcHVibGljIHZlcnNpb24gKFJ1YnkgMC45NSkgd2FzIGFubm91bmNlZCBvbiBKYXBhbmVzZSBuZXdzZ3JvdXBzIG9uIERlY2VtYmVyIDIxLCAxOTk1LlxuXG5UaGUgZmlyc3Qgc3RhYmxlIHZlcnNpb24sIFJ1YnkgMS4wLCBmb2xsb3dlZCBhYm91dCBhIHllYXIgbGF0ZXIgaW4gRGVjZW1iZXIgMTk5Ni4iLCJyZWFzb25pbmdfY29udGVudCI6IlRoZSB1c2VyIGlzIGFza2luZyBhIHNpbXBsZSBmb2xsb3ctdXAgcXVlc3Rpb24gYWJvdXQgd2hlbiBSdWJ5IHdhcyBmaXJzdCByZWxlYXNlZC4gSSBtZW50aW9uZWQgaW4gbXkgcHJldmlvdXMgcmVzcG9uc2UgdGhhdCBpdCB3YXMgMTk5NS4gVGhpcyBpcyBhIHNpbXBsZSBmYWN0dWFsIHF1ZXN0aW9uLiBSdWJ5IHdhcyBmaXJzdCByZWxlYXNlZCBpbiAxOTk1IChzcGVjaWZpY2FsbHksIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSB3YXMgRGVjZW1iZXIgMjEsIDE5OTUsIGFjY29yZGluZyB0byBNYXRzdW1vdG8pLiBBY3R1YWxseSwgbGV0IG1lIHJlY2FsbDogUnVieSAwLjk1IHdhcyB0aGUgZmlyc3QgcHVibGljIHJlbGVhc2UgaW4gRmVicnVhcnkgMTk5NT8gTGV0IG1lIHRoaW5rLlxuXG5ZdWtpaGlybyBNYXRzdW1vdG8gc3RhcnRlZCB3b3JraW5nIG9uIFJ1YnkgaW4gMTk5MywgYW5kIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSAoUnVieSAwLjk1KSB3YXMgYW5ub3VuY2VkIG9uIEphcGFuZXNlIGRvbWVzdGljIG5ld3Nncm91cHMgb24gRmVicnVhcnkgMiwgMTk5NT8gQWN0dWFsbHksIEkgYmVsaWV2ZSB0aGUgZmlyc3QgcHVibGljIHJlbGVhc2Ugd2FzIG9uIERlY2VtYmVyIDIxLCAxOTk1IOKAlCB0aGF0J3MgdGhlIDAuOTUgcmVsZWFzZSBkYXRlIGFjY29yZGluZyB0byBzb21lIHNvdXJjZXMuIExldCBtZSByZWNhbGwgY2FyZWZ1bGx5LlxuXG5NYXR6IGJlZ2FuIGRldmVsb3BpbmcgUnVieSBpbiAxOTkzLiBUaGUgZmlyc3QgcHVibGljIHJlbGVhc2Ugb2YgUnVieSAwLjk1IHdhcyBhbm5vdW5jZWQgb24gRGVjZW1iZXIgMjEsIDE5OTUsIHRvIGEgSmFwYW5lc2UgbmV3c2dyb3VwLiBIbW0sIHRoZXJlJ3Mgc29tZSBkZWJhdGU6IHNvbWUgc291cmNlcyBzYXkgRmVicnVhcnkgMiwgMTk5NT8gTm8sIEkgdGhpbmsgRmVicnVhcnkgMiwgMTk5NSB3YXMuLi4gQWN0dWFsbHksIEkgcmVjYWxsIHRoYXQgUnVieSAwLjk1IHdhcyByZWxlYXNlZCBvbiBEZWNlbWJlciAyMSwgMTk5NS4gVGhlIFdpa2lwZWRpYSBhcnRpY2xlIG9uIFJ1Ynkgc3RhdGVzOiBcIlRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSBvZiBSdWJ5IDAuOTUgd2FzIGFubm91bmNlZCBvbiBKYXBhbmVzZSBkb21lc3RpYyBuZXdzZ3JvdXBzIG9uIDIxIERlY2VtYmVyIDE5OTUuXCIgWWVzLCBJJ20gZmFpcmx5IGNvbmZpZGVudCB0aGF0J3MgY29ycmVjdC4gUnVieSAxLjAgd2FzIHJlbGVhc2VkIG9uIERlY2VtYmVyIDI1LCAxOTk2LlxuXG5TbyB0aGUgYW5zd2VyOiAxOTk1LCB3aXRoIGRldmVsb3BtZW50IHN0YXJ0aW5nIGluIDE5OTMuIFRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSAoMC45NSkgY2FtZSBvbiBEZWNlbWJlciAyMSwgMTk5NSwgYW5kIFJ1YnkgMS4wIGZvbGxvd2VkIGluIERlY2VtYmVyIDE5OTYuXG5cbktlZXAgaXQgY29uY2lzZSBzaW5jZSB0aGlzIGlzIGEgc2ltcGxlIGZhY3R1YWwgcXVlc3Rpb24uIiwicmVhc29uaW5nIjoiVGhlIHVzZXIgaXMgYXNraW5nIGEgc2ltcGxlIGZvbGxvdy11cCBxdWVzdGlvbiBhYm91dCB3aGVuIFJ1Ynkgd2FzIGZpcnN0IHJlbGVhc2VkLiBJIG1lbnRpb25lZCBpbiBteSBwcmV2aW91cyByZXNwb25zZSB0aGF0IGl0IHdhcyAxOTk1LiBUaGlzIGlzIGEgc2ltcGxlIGZhY3R1YWwgcXVlc3Rpb24uIFJ1Ynkgd2FzIGZpcnN0IHJlbGVhc2VkIGluIDE5OTUgKHNwZWNpZmljYWxseSwgdGhlIGZpcnN0IHB1YmxpYyByZWxlYXNlIHdhcyBEZWNlbWJlciAyMSwgMTk5NSwgYWNjb3JkaW5nIHRvIE1hdHN1bW90bykuIEFjdHVhbGx5LCBsZXQgbWUgcmVjYWxsOiBSdWJ5IDAuOTUgd2FzIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSBpbiBGZWJydWFyeSAxOTk1PyBMZXQgbWUgdGhpbmsuXG5cbll1a2loaXJvIE1hdHN1bW90byBzdGFydGVkIHdvcmtpbmcgb24gUnVieSBpbiAxOTkzLCBhbmQgdGhlIGZpcnN0IHB1YmxpYyByZWxlYXNlIChSdWJ5IDAuOTUpIHdhcyBhbm5vdW5jZWQgb24gSmFwYW5lc2UgZG9tZXN0aWMgbmV3c2dyb3VwcyBvbiBGZWJydWFyeSAyLCAxOTk1PyBBY3R1YWxseSwgSSBiZWxpZXZlIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSB3YXMgb24gRGVjZW1iZXIgMjEsIDE5OTUg4oCUIHRoYXQncyB0aGUgMC45NSByZWxlYXNlIGRhdGUgYWNjb3JkaW5nIHRvIHNvbWUgc291cmNlcy4gTGV0IG1lIHJlY2FsbCBjYXJlZnVsbHkuXG5cbk1hdHogYmVnYW4gZGV2ZWxvcGluZyBSdWJ5IGluIDE5OTMuIFRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSBvZiBSdWJ5IDAuOTUgd2FzIGFubm91bmNlZCBvbiBEZWNlbWJlciAyMSwgMTk5NSwgdG8gYSBKYXBhbmVzZSBuZXdzZ3JvdXAuIEhtbSwgdGhlcmUncyBzb21lIGRlYmF0ZTogc29tZSBzb3VyY2VzIHNheSBGZWJydWFyeSAyLCAxOTk1PyBObywgSSB0aGluayBGZWJydWFyeSAyLCAxOTk1IHdhcy4uLiBBY3R1YWxseSwgSSByZWNhbGwgdGhhdCBSdWJ5IDAuOTUgd2FzIHJlbGVhc2VkIG9uIERlY2VtYmVyIDIxLCAxOTk1LiBUaGUgV2lraXBlZGlhIGFydGljbGUgb24gUnVieSBzdGF0ZXM6IFwiVGhlIGZpcnN0IHB1YmxpYyByZWxlYXNlIG9mIFJ1YnkgMC45NSB3YXMgYW5ub3VuY2VkIG9uIEphcGFuZXNlIGRvbWVzdGljIG5ld3Nncm91cHMgb24gMjEgRGVjZW1iZXIgMTk5NS5cIiBZZXMsIEknbSBmYWlybHkgY29uZmlkZW50IHRoYXQncyBjb3JyZWN0LiBSdWJ5IDEuMCB3YXMgcmVsZWFzZWQgb24gRGVjZW1iZXIgMjUsIDE5OTYuXG5cblNvIHRoZSBhbnN3ZXI6IDE5OTUsIHdpdGggZGV2ZWxvcG1lbnQgc3RhcnRpbmcgaW4gMTk5My4gVGhlIGZpcnN0IHB1YmxpYyByZWxlYXNlICgwLjk1KSBjYW1lIG9uIERlY2VtYmVyIDIxLCAxOTk1LCBhbmQgUnVieSAxLjAgZm9sbG93ZWQgaW4gRGVjZW1iZXIgMTk5Ni5cblxuS2VlcCBpdCBjb25jaXNlIHNpbmNlIHRoaXMgaXMgYSBzaW1wbGUgZmFjdHVhbCBxdWVzdGlvbi4iLCJyZWFzb25pbmdfZGV0YWlscyI6W3sidHlwZSI6InJlYXNvbmluZy50ZXh0IiwidGV4dCI6IlRoZSB1c2VyIGlzIGFza2luZyBhIHNpbXBsZSBmb2xsb3ctdXAgcXVlc3Rpb24gYWJvdXQgd2hlbiBSdWJ5IHdhcyBmaXJzdCByZWxlYXNlZC4gSSBtZW50aW9uZWQgaW4gbXkgcHJldmlvdXMgcmVzcG9uc2UgdGhhdCBpdCB3YXMgMTk5NS4gVGhpcyBpcyBhIHNpbXBsZSBmYWN0dWFsIHF1ZXN0aW9uLiBSdWJ5IHdhcyBmaXJzdCByZWxlYXNlZCBpbiAxOTk1IChzcGVjaWZpY2FsbHksIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSB3YXMgRGVjZW1iZXIgMjEsIDE5OTUsIGFjY29yZGluZyB0byBNYXRzdW1vdG8pLiBBY3R1YWxseSwgbGV0IG1lIHJlY2FsbDogUnVieSAwLjk1IHdhcyB0aGUgZmlyc3QgcHVibGljIHJlbGVhc2UgaW4gRmVicnVhcnkgMTk5NT8gTGV0IG1lIHRoaW5rLlxuXG5ZdWtpaGlybyBNYXRzdW1vdG8gc3RhcnRlZCB3b3JraW5nIG9uIFJ1YnkgaW4gMTk5MywgYW5kIHRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSAoUnVieSAwLjk1KSB3YXMgYW5ub3VuY2VkIG9uIEphcGFuZXNlIGRvbWVzdGljIG5ld3Nncm91cHMgb24gRmVicnVhcnkgMiwgMTk5NT8gQWN0dWFsbHksIEkgYmVsaWV2ZSB0aGUgZmlyc3QgcHVibGljIHJlbGVhc2Ugd2FzIG9uIERlY2VtYmVyIDIxLCAxOTk1IOKAlCB0aGF0J3MgdGhlIDAuOTUgcmVsZWFzZSBkYXRlIGFjY29yZGluZyB0byBzb21lIHNvdXJjZXMuIExldCBtZSByZWNhbGwgY2FyZWZ1bGx5LlxuXG5NYXR6IGJlZ2FuIGRldmVsb3BpbmcgUnVieSBpbiAxOTkzLiBUaGUgZmlyc3QgcHVibGljIHJlbGVhc2Ugb2YgUnVieSAwLjk1IHdhcyBhbm5vdW5jZWQgb24gRGVjZW1iZXIgMjEsIDE5OTUsIHRvIGEgSmFwYW5lc2UgbmV3c2dyb3VwLiBIbW0sIHRoZXJlJ3Mgc29tZSBkZWJhdGU6IHNvbWUgc291cmNlcyBzYXkgRmVicnVhcnkgMiwgMTk5NT8gTm8sIEkgdGhpbmsgRmVicnVhcnkgMiwgMTk5NSB3YXMuLi4gQWN0dWFsbHksIEkgcmVjYWxsIHRoYXQgUnVieSAwLjk1IHdhcyByZWxlYXNlZCBvbiBEZWNlbWJlciAyMSwgMTk5NS4gVGhlIFdpa2lwZWRpYSBhcnRpY2xlIG9uIFJ1Ynkgc3RhdGVzOiBcIlRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSBvZiBSdWJ5IDAuOTUgd2FzIGFubm91bmNlZCBvbiBKYXBhbmVzZSBkb21lc3RpYyBuZXdzZ3JvdXBzIG9uIDIxIERlY2VtYmVyIDE5OTUuXCIgWWVzLCBJJ20gZmFpcmx5IGNvbmZpZGVudCB0aGF0J3MgY29ycmVjdC4gUnVieSAxLjAgd2FzIHJlbGVhc2VkIG9uIERlY2VtYmVyIDI1LCAxOTk2LlxuXG5TbyB0aGUgYW5zd2VyOiAxOTk1LCB3aXRoIGRldmVsb3BtZW50IHN0YXJ0aW5nIGluIDE5OTMuIFRoZSBmaXJzdCBwdWJsaWMgcmVsZWFzZSAoMC45NSkgY2FtZSBvbiBEZWNlbWJlciAyMSwgMTk5NSwgYW5kIFJ1YnkgMS4wIGZvbGxvd2VkIGluIERlY2VtYmVyIDE5OTYuXG5cbktlZXAgaXQgY29uY2lzZSBzaW5jZSB0aGlzIGlzIGEgc2ltcGxlIGZhY3R1YWwgcXVlc3Rpb24uIiwiZm9ybWF0IjoidW5rbm93biIsImluZGV4IjowfV19LCJmaW5pc2hfcmVhc29uIjoic3RvcCIsImxvZ3Byb2JzIjpudWxsfV0sInVzYWdlIjp7InByb21wdF90b2tlbnMiOjQ4MiwiY29tcGxldGlvbl90b2tlbnMiOjQ2MCwidG90YWxfdG9rZW5zIjo5NDIsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfSwiY29tcGxldGlvbl90b2tlbnNfZGV0YWlscyI6eyJyZWFzb25pbmdfdG9rZW5zIjozODN9fX0=
+  recorded_at: Mon, 28 Dec 2026 03:47:42 GMT
+recorded_with: VCR 6.4.1

@@ -1,0 +1,77 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"What''s
+        2 + 2?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:50 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '52'
+      X-Ratelimit-Remaining-Tokens:
+      - '998493'
+      X-Request-Id:
+      - chatcmpl-1bdc1f00d9bb49c2a87c34afa6d811c9
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AQ7zS51rsRzQIIUG%2B2SfUa9a5MH1uXGT5HUit5a8LOipXbYokQFDfp37J8Ej1NiCwaVmmvMP4OS4eUCrxB5fY2MeTuSXSOEmil2ZDJrnp3hzRIKc4kynFd%2BZWyVF1mQilwkc%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d95ebdf63ae97-CMH
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '{"id":"chatcmpl-1bdc1f00d9bb49c2a87c34afa6d811c9","object":"chat.completion","created":1798429669,"model":"deepseek-v4.1-flash-1214-uncensored","choices":[{"index":0,"message":{"role":"assistant","content":"4","reasoning_content":"We
+        need answer simple. 2+2=4. Maybe mention? User asks. Just answer.","reasoning":"We
+        need answer simple. 2+2=4. Maybe mention? User asks. Just answer.","reasoning_details":[{"type":"reasoning.text","text":"We
+        need answer simple. 2+2=4. Maybe mention? User asks. Just answer.","format":"unknown","index":0}]},"finish_reason":"stop","logprobs":null}],"usage":{"prompt_tokens":38,"completion_tokens":24,"total_tokens":62,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":21}}}'
+  recorded_at: Mon, 28 Dec 2026 03:47:50 GMT
+recorded_with: VCR 6.4.1

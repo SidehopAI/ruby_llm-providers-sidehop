@@ -1,0 +1,87 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"glm-5.3","messages":[{"role":"user","content":"What is the
+        capital of France?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:59 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '51'
+      X-Ratelimit-Remaining-Tokens:
+      - '995562'
+      X-Request-Id:
+      - chatcmpl-856a95f8197f46838975880b6820de03
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3A50AwK2HfwwyDWN%2BF6sDQgjWgz1Z2mZNA6iV%2Bsnq%2BQ8DfuchWmZ0OFgv2VgtSCcngDn5NfzOwr2fWM6f8WKi7MPChZ%2BEPmecCgXWfMcpKpFB9gegsezDckiiF40xFVVeG%2F2g%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d96202d28addf-CMH
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '{"id":"chatcmpl-856a95f8197f46838975880b6820de03","object":"chat.completion","created":1798429677,"model":"glm-5.3","choices":[{"index":0,"message":{"role":"assistant","content":"The
+        capital of France is **Paris**.","reasoning_content":"The user is asking a
+        very simple factual question: \"What is the capital of France?\"\n\nThe answer
+        is Paris. This is one of the most basic geography questions. I should give
+        a direct, concise answer. There''s no need for elaboration, caveats, or lengthy
+        explanations. The format should be short and to the point.","reasoning":"The
+        user is asking a very simple factual question: \"What is the capital of France?\"\n\nThe
+        answer is Paris. This is one of the most basic geography questions. I should
+        give a direct, concise answer. There''s no need for elaboration, caveats,
+        or lengthy explanations. The format should be short and to the point.","reasoning_details":[{"type":"reasoning.text","text":"The
+        user is asking a very simple factual question: \"What is the capital of France?\"\n\nThe
+        answer is Paris. This is one of the most basic geography questions. I should
+        give a direct, concise answer. There''s no need for elaboration, caveats,
+        or lengthy explanations. The format should be short and to the point.","format":"unknown","index":0}]},"finish_reason":"stop","logprobs":null}],"usage":{"prompt_tokens":19,"completion_tokens":78,"total_tokens":97,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":68}}}'
+  recorded_at: Mon, 28 Dec 2026 03:47:59 GMT
+recorded_with: VCR 6.4.1

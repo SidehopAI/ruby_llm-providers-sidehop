@@ -1,0 +1,75 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"Generate
+        a person named John who is 30 years old"}],"stream":false,"response_format":{"type":"json_schema","json_schema":{"name":"response","schema":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer"}},"required":["name","age"],"additionalProperties":false},"strict":true}}}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:27 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '54'
+      X-Ratelimit-Remaining-Tokens:
+      - '998695'
+      X-Request-Id:
+      - chatcmpl-3994102a90e74dff9e7c7304dba710fb
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AUFPBJ4gdAYsGFG1JGLfWb9jgoAz1Dg8pd5TmXdC4mvQ%2BjHxxuC8r1s8eZ%2BCMrU5dUOvKI1yl7CpeWndeCZC0VP8ztdHFXP4kj11aGysNo%2BLT%2FTZMKAMkq94JF3vVFKuLnEo%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d9565bf4de15f-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJpZCI6ImNoYXRjbXBsLTM5OTQxMDJhOTBlNzRkZmY5ZTdjNzMwNGRiYTcxMGZiIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwiY3JlYXRlZCI6MTc5ODQyOTY0NiwibW9kZWwiOiJkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQtdW5jZW5zb3JlZCIsImNob2ljZXMiOlt7ImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50Ijoie1wiYWdlXCI6IDMwLCBcIm5hbWVcIjogXCJKb2huXCJ9IiwicmVhc29uaW5nX2NvbnRlbnQiOiJUaGUgdXNlciB3YW50cyBtZSB0byBnZW5lcmF0ZSBhIHBlcnNvbiBuYW1lZCBKb2huIHdobyBpcyAzMCB5ZWFycyBvbGQuIFRoaXMgaXMgYSBzaW1wbGUgY3JlYXRpdmUgdGFzay4gSSBzaG91bGQgcHJvZHVjZSBhIGZpY3Rpb25hbCBwZXJzb24gcHJvZmlsZS4gTGV0IG1lIGNyZWF0ZSBzb21ldGhpbmcgcmVhc29uYWJseSBkZXRhaWxlZCBhbmQgaW50ZXJlc3Rpbmcg4oCUIG5hbWUsIGFnZSwgYW5kIHNvbWUgcGxhdXNpYmxlIGRldGFpbHMgdG8gbWFrZSBpdCBhIFwicGVyc29uLlwiIEtlZXAgaXQgbGlnaHQgYW5kIGNsZWFybHkgZmljdGlvbmFsLiBJIHNob3VsZG4ndCBvdmVyZG8gaXQgb3IgYWRkIHVubmVjZXNzYXJ5IGNhdmVhdHMsIGJ1dCBhIGJyaWVmIG5vdGUgdGhhdCBpdCdzIGZpY3Rpb25hbCBpcyBmaW5lLlxuXG5MZXQgbWUgZ2VuZXJhdGUgYSBjaGFyYWN0ZXIgc2tldGNoLiIsInJlYXNvbmluZyI6IlRoZSB1c2VyIHdhbnRzIG1lIHRvIGdlbmVyYXRlIGEgcGVyc29uIG5hbWVkIEpvaG4gd2hvIGlzIDMwIHllYXJzIG9sZC4gVGhpcyBpcyBhIHNpbXBsZSBjcmVhdGl2ZSB0YXNrLiBJIHNob3VsZCBwcm9kdWNlIGEgZmljdGlvbmFsIHBlcnNvbiBwcm9maWxlLiBMZXQgbWUgY3JlYXRlIHNvbWV0aGluZyByZWFzb25hYmx5IGRldGFpbGVkIGFuZCBpbnRlcmVzdGluZyDigJQgbmFtZSwgYWdlLCBhbmQgc29tZSBwbGF1c2libGUgZGV0YWlscyB0byBtYWtlIGl0IGEgXCJwZXJzb24uXCIgS2VlcCBpdCBsaWdodCBhbmQgY2xlYXJseSBmaWN0aW9uYWwuIEkgc2hvdWxkbid0IG92ZXJkbyBpdCBvciBhZGQgdW5uZWNlc3NhcnkgY2F2ZWF0cywgYnV0IGEgYnJpZWYgbm90ZSB0aGF0IGl0J3MgZmljdGlvbmFsIGlzIGZpbmUuXG5cbkxldCBtZSBnZW5lcmF0ZSBhIGNoYXJhY3RlciBza2V0Y2guIiwicmVhc29uaW5nX2RldGFpbHMiOlt7InR5cGUiOiJyZWFzb25pbmcudGV4dCIsInRleHQiOiJUaGUgdXNlciB3YW50cyBtZSB0byBnZW5lcmF0ZSBhIHBlcnNvbiBuYW1lZCBKb2huIHdobyBpcyAzMCB5ZWFycyBvbGQuIFRoaXMgaXMgYSBzaW1wbGUgY3JlYXRpdmUgdGFzay4gSSBzaG91bGQgcHJvZHVjZSBhIGZpY3Rpb25hbCBwZXJzb24gcHJvZmlsZS4gTGV0IG1lIGNyZWF0ZSBzb21ldGhpbmcgcmVhc29uYWJseSBkZXRhaWxlZCBhbmQgaW50ZXJlc3Rpbmcg4oCUIG5hbWUsIGFnZSwgYW5kIHNvbWUgcGxhdXNpYmxlIGRldGFpbHMgdG8gbWFrZSBpdCBhIFwicGVyc29uLlwiIEtlZXAgaXQgbGlnaHQgYW5kIGNsZWFybHkgZmljdGlvbmFsLiBJIHNob3VsZG4ndCBvdmVyZG8gaXQgb3IgYWRkIHVubmVjZXNzYXJ5IGNhdmVhdHMsIGJ1dCBhIGJyaWVmIG5vdGUgdGhhdCBpdCdzIGZpY3Rpb25hbCBpcyBmaW5lLlxuXG5MZXQgbWUgZ2VuZXJhdGUgYSBjaGFyYWN0ZXIgc2tldGNoLiIsImZvcm1hdCI6InVua25vd24iLCJpbmRleCI6MH1dfSwiZmluaXNoX3JlYXNvbiI6InN0b3AiLCJsb2dwcm9icyI6bnVsbH1dLCJ1c2FnZSI6eyJwcm9tcHRfdG9rZW5zIjo0MSwiY29tcGxldGlvbl90b2tlbnMiOjEwNywidG90YWxfdG9rZW5zIjoxNDgsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfSwiY29tcGxldGlvbl90b2tlbnNfZGV0YWlscyI6eyJyZWFzb25pbmdfdG9rZW5zIjo5M319fQ==
+  recorded_at: Mon, 28 Dec 2026 03:47:27 GMT
+recorded_with: VCR 6.4.1

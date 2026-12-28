@@ -1,0 +1,78 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"What
+        is the capital of France?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:55 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '50'
+      X-Ratelimit-Remaining-Tokens:
+      - '998191'
+      X-Request-Id:
+      - chatcmpl-fffbc8a54f1f4379a2e01edffc4d12b2
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3A5iPnjf9H0jzakNMNkcPc0m8ZyFLrkW4py6fXiorBFNVGMYb%2BHlD9izJGJ5U9L4HeEetchpupmdaqvXgGnVU6n63Yp26KD4hL%2BS%2BLtoe1PnZkcags57B7Uwr6qCi9HKAFP%2BE%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d96189a27bd1f-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '{"id":"chatcmpl-fffbc8a54f1f4379a2e01edffc4d12b2","object":"chat.completion","created":1798429674,"model":"deepseek-v4.1-flash-1214-uncensored","choices":[{"index":0,"message":{"role":"assistant","content":"The
+        capital of France is Paris.","reasoning_content":"We need answer. Simple.
+        Capital France Paris. Need maybe concise.","reasoning":"We need answer. Simple.
+        Capital France Paris. Need maybe concise.","reasoning_details":[{"type":"reasoning.text","text":"We
+        need answer. Simple. Capital France Paris. Need maybe concise.","format":"unknown","index":0}]},"finish_reason":"stop","logprobs":null}],"usage":{"prompt_tokens":37,"completion_tokens":23,"total_tokens":60,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":14}}}'
+  recorded_at: Mon, 28 Dec 2026 03:47:55 GMT
+recorded_with: VCR 6.4.1

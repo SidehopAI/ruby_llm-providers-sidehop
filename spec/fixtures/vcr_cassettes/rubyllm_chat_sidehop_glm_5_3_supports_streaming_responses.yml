@@ -1,0 +1,161 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"glm-5.3","messages":[{"role":"user","content":"Count from
+        1 to 3"}],"stream":true,"stream_options":{"include_usage":true}}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:28 GMT
+      Content-Type:
+      - text/event-stream; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '54'
+      X-Ratelimit-Remaining-Tokens:
+      - '998073'
+      X-Request-Id:
+      - chatcmpl-ae17e1a26da04427860119f5b47a9010
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AfsKNwgmf1JABWpQs%2FDbNzbomcSzmS7IdxckWPjaR%2BsqHYrf3g6mNSTlZj3BLnH2JcSpT10HTBXiUk16eYAeHkRPgn6%2FFgibw5UgR6b0BEg6GGBY475nIA%2F5hxwkDamD%2FVPQ%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d956cdbf66175-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: UTF-8
+      string: |+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"The","reasoning":"The","reasoning_details":[{"type":"reasoning.text","text":"The","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" user wants","reasoning":" user wants","reasoning_details":[{"type":"reasoning.text","text":" user wants","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" me to count from 1","reasoning":" me to count from 1","reasoning_details":[{"type":"reasoning.text","text":" me to count from 1","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" to 3. This is","reasoning":" to 3. This is","reasoning_details":[{"type":"reasoning.text","text":" to 3. This is","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" a very simple request. Let","reasoning":" a very simple request. Let","reasoning_details":[{"type":"reasoning.text","text":" a very simple request. Let","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" me think about what","reasoning":" me think about what","reasoning_details":[{"type":"reasoning.text","text":" me think about what","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" the best response would","reasoning":" the best response would","reasoning_details":[{"type":"reasoning.text","text":" the best response would","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" be.\n\nThis is extremely","reasoning":" be.\n\nThis is extremely","reasoning_details":[{"type":"reasoning.text","text":" be.\n\nThis is extremely","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" simple - counting ","reasoning":" simple - counting ","reasoning_details":[{"type":"reasoning.text","text":" simple - counting ","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"1 to 3","reasoning":"1 to 3","reasoning_details":[{"type":"reasoning.text","text":"1 to 3","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":". The user might be","reasoning":". The user might be","reasoning_details":[{"type":"reasoning.text","text":". The user might be","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" testing me, might","reasoning":" testing me, might","reasoning_details":[{"type":"reasoning.text","text":" testing me, might","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" want this for some","reasoning":" want this for some","reasoning_details":[{"type":"reasoning.text","text":" want this for some","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" demonstration purpose, or might","reasoning":" demonstration purpose, or might","reasoning_details":[{"type":"reasoning.text","text":" demonstration purpose, or might","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" genuinely want this simple output.\n\nThe appropriate","reasoning":" genuinely want this simple output.\n\nThe appropriate","reasoning_details":[{"type":"reasoning.text","text":" genuinely want this simple output.\n\nThe appropriate","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" response is to simply","reasoning":" response is to simply","reasoning_details":[{"type":"reasoning.text","text":" response is to simply","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" count: 1, 2,","reasoning":" count: 1, 2,","reasoning_details":[{"type":"reasoning.text","text":" count: 1, 2,","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" 3.\n\nI","reasoning":" 3.\n\nI","reasoning_details":[{"type":"reasoning.text","text":" 3.\n\nI","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" could format this a","reasoning":" could format this a","reasoning_details":[{"type":"reasoning.text","text":" could format this a","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" few ways:\n- \"","reasoning":" few ways:\n- \"","reasoning_details":[{"type":"reasoning.text","text":" few ways:\n- \"","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"1, 2, ","reasoning":"1, 2, ","reasoning_details":[{"type":"reasoning.text","text":"1, 2, ","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"3\"\n- \"1\n","reasoning":"3\"\n- \"1\n","reasoning_details":[{"type":"reasoning.text","text":"3\"\n- \"1\n","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"2\n3\"\n","reasoning":"2\n3\"\n","reasoning_details":[{"type":"reasoning.text","text":"2\n3\"\n","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"- \"One, two, three\"\n\n","reasoning":"- \"One, two, three\"\n\n","reasoning_details":[{"type":"reasoning.text","text":"- \"One, two, three\"\n\n","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"The simplest and most direct interpretation is just","reasoning":"The simplest and most direct interpretation is just","reasoning_details":[{"type":"reasoning.text","text":"The simplest and most direct interpretation is just","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" listing the numbers. I shouldn","reasoning":" listing the numbers. I shouldn","reasoning_details":[{"type":"reasoning.text","text":" listing the numbers. I shouldn","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"'t overthink this","reasoning":"'t overthink this","reasoning_details":[{"type":"reasoning.text","text":"'t overthink this","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" or add unnecessary padding","reasoning":" or add unnecessary padding","reasoning_details":[{"type":"reasoning.text","text":" or add unnecessary padding","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":". A brief, direct","reasoning":". A brief, direct","reasoning_details":[{"type":"reasoning.text","text":". A brief, direct","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" response is appropriate here.\n\nThe","reasoning":" response is appropriate here.\n\nThe","reasoning_details":[{"type":"reasoning.text","text":" response is appropriate here.\n\nThe","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" user said \"count","reasoning":" user said \"count","reasoning_details":[{"type":"reasoning.text","text":" user said \"count","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" from 1 to 3","reasoning":" from 1 to 3","reasoning_details":[{"type":"reasoning.text","text":" from 1 to 3","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"\" so they want","reasoning":"\" so they want","reasoning_details":[{"type":"reasoning.text","text":"\" so they want","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" the numbers 1 through","reasoning":" the numbers 1 through","reasoning_details":[{"type":"reasoning.text","text":" the numbers 1 through","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" 3. I'll just","reasoning":" 3. I'll just","reasoning_details":[{"type":"reasoning.text","text":" 3. I'll just","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" do that simply and","reasoning":" do that simply and","reasoning_details":[{"type":"reasoning.text","text":" do that simply and","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" clearly. No need for extensive","reasoning":" clearly. No need for extensive","reasoning_details":[{"type":"reasoning.text","text":" clearly. No need for extensive","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" explanation or formatting.","reasoning":" explanation or formatting.","reasoning_details":[{"type":"reasoning.text","text":" explanation or formatting.","format":"unknown","index":0}]}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","content":"1, 2,"}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","content":" 3"}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"delta":{"role":"assistant","content":""}}]}
+
+        data: {"id":"chatcmpl-ae17e1a26da04427860119f5b47a9010","created":1798429647,"object":"chat.completion.chunk","model":"glm-5.3","choices":[{"index":0,"finish_reason":"stop","delta":{"role":"assistant","content":""}}],"usage":{"prompt_tokens":19,"completion_tokens":197,"total_tokens":216,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":189}}}
+
+        data: [DONE]
+
+  recorded_at: Mon, 28 Dec 2026 03:47:30 GMT
+recorded_with: VCR 6.4.1
+...

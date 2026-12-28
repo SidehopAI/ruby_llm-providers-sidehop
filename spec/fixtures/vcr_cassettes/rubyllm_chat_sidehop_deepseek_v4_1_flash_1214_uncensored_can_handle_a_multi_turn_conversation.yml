@@ -1,0 +1,167 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"Who
+        created the programming language Ruby?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:52 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '51'
+      X-Ratelimit-Remaining-Tokens:
+      - '998431'
+      X-Request-Id:
+      - chatcmpl-342fef962f8c435aa4aa92b2ec84a6a3
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AtbmE%2BdTEd3asxBiA3LtpnNWiFipMpw5y8dM8izI2iQnpfHNUi635TpkghK6dSwl%2FEqhhii9Vx72KRK%2Ff%2FV7N5tA6AM3XpfI%2FFtj6W9Q0t3hg0h9BVJmW5Ju8I3mujGJIMaM%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d96018ce81b3c-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJpZCI6ImNoYXRjbXBsLTM0MmZlZjk2MmY4YzQzNWFhNGFhOTJiMmVjODRhNmEzIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwiY3JlYXRlZCI6MTc5ODQyOTY3MSwibW9kZWwiOiJkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQtdW5jZW5zb3JlZCIsImNob2ljZXMiOlt7ImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiUnVieSB3YXMgY3JlYXRlZCBieSAqKll1a2loaXJvIOKAnE1hdHrigJ0gTWF0c3Vtb3RvKiosIGEgSmFwYW5lc2UgY29tcHV0ZXIgc2NpZW50aXN0LiBIZSBiZWdhbiBkZXZlbG9waW5nIGl0IGluIHRoZSBtaWQtMTk5MHMgYW5kIHJlbGVhc2VkIHRoZSBmaXJzdCB2ZXJzaW9uIGluICoqMTk5NSoqLiIsInJlYXNvbmluZ19jb250ZW50IjoiV2UgbmVlZCBhbnN3ZXIuIFVzZXIgYXNrcyB3aG8gY3JlYXRlZCBSdWJ5IHByb2dyYW1taW5nIGxhbmd1YWdlLiBBbnN3ZXIgWXVraWhpcm8gTWF0c3Vtb3RvIChNYXR6KS4gQ3JlYXRlZCBpbiAxOTk1LiBOZWVkIGNvbmNpc2UuIE1heWJlIG1lbnRpb24gXCJZdWtpaGlybyAnTWF0eicgTWF0c3Vtb3RvXCIuIEZpbmFsLiBcbiIsInJlYXNvbmluZyI6IldlIG5lZWQgYW5zd2VyLiBVc2VyIGFza3Mgd2hvIGNyZWF0ZWQgUnVieSBwcm9ncmFtbWluZyBsYW5ndWFnZS4gQW5zd2VyIFl1a2loaXJvIE1hdHN1bW90byAoTWF0eikuIENyZWF0ZWQgaW4gMTk5NS4gTmVlZCBjb25jaXNlLiBNYXliZSBtZW50aW9uIFwiWXVraWhpcm8gJ01hdHonIE1hdHN1bW90b1wiLiBGaW5hbC4gXG4iLCJyZWFzb25pbmdfZGV0YWlscyI6W3sidHlwZSI6InJlYXNvbmluZy50ZXh0IiwidGV4dCI6IldlIG5lZWQgYW5zd2VyLiBVc2VyIGFza3Mgd2hvIGNyZWF0ZWQgUnVieSBwcm9ncmFtbWluZyBsYW5ndWFnZS4gQW5zd2VyIFl1a2loaXJvIE1hdHN1bW90byAoTWF0eikuIENyZWF0ZWQgaW4gMTk5NS4gTmVlZCBjb25jaXNlLiBNYXliZSBtZW50aW9uIFwiWXVraWhpcm8gJ01hdHonIE1hdHN1bW90b1wiLiBGaW5hbC4gXG4iLCJmb3JtYXQiOiJ1bmtub3duIiwiaW5kZXgiOjB9XX0sImZpbmlzaF9yZWFzb24iOiJzdG9wIiwibG9ncHJvYnMiOm51bGx9XSwidXNhZ2UiOnsicHJvbXB0X3Rva2VucyI6MzcsImNvbXBsZXRpb25fdG9rZW5zIjo5NSwidG90YWxfdG9rZW5zIjoxMzIsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfSwiY29tcGxldGlvbl90b2tlbnNfZGV0YWlscyI6eyJyZWFzb25pbmdfdG9rZW5zIjo1MH19fQ==
+  recorded_at: Mon, 28 Dec 2026 03:47:52 GMT
+- request:
+    method: post
+    uri: https://api.sidehop.com/v1/chat/completions
+    body:
+      encoding: UTF-8
+      string: '{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"Who
+        created the programming language Ruby?"},{"role":"assistant","content":"Ruby
+        was created by **Yukihiro “Matz” Matsumoto**, a Japanese computer scientist.
+        He began developing it in the mid-1990s and released the first version in
+        **1995**.","reasoning":"We need answer. User asks who created Ruby programming
+        language. Answer Yukihiro Matsumoto (Matz). Created in 1995. Need concise.
+        Maybe mention \"Yukihiro ''Matz'' Matsumoto\". Final. \n","reasoning_content":"We
+        need answer. User asks who created Ruby programming language. Answer Yukihiro
+        Matsumoto (Matz). Created in 1995. Need concise. Maybe mention \"Yukihiro
+        ''Matz'' Matsumoto\". Final. \n"},{"role":"user","content":"What year was
+        Ruby first released?"}],"stream":false}'
+    headers:
+      User-Agent:
+      - Faraday v2.17.0
+      Authorization:
+      - Bearer <AUTH_TOKEN>
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Mon, 28 Dec 2026 03:47:54 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Cf-Placement:
+      - remote-FRA
+      Access-Control-Allow-Origin:
+      - "*"
+      Cache-Control:
+      - no-store
+      Access-Control-Allow-Headers:
+      - Authorization, Content-Type, X-Api-Key, Anthropic-Version, Anthropic-Beta,
+        Anthropic-Dangerous-Direct-Browser-Access, X-Stainless-Lang, X-Stainless-Package-Version,
+        X-Stainless-OS, X-Stainless-Arch, X-Stainless-Runtime, X-Stainless-Runtime-Version,
+        X-Stainless-Retry-Count, X-Stainless-Timeout, X-Stainless-Helper, X-Stainless-Helper-Method
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - x-request-id, request-id, x-ratelimit-limit-requests, x-ratelimit-remaining-requests,
+        x-ratelimit-limit-tokens, x-ratelimit-remaining-tokens, retry-after
+      X-Ratelimit-Limit-Requests:
+      - '60'
+      X-Ratelimit-Limit-Tokens:
+      - '1000000'
+      X-Ratelimit-Remaining-Requests:
+      - '51'
+      X-Ratelimit-Remaining-Tokens:
+      - '998362'
+      X-Request-Id:
+      - chatcmpl-116627194be44118aa1ec48045b18a7e
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3Am%2Bo1sPq4kMHr47Y94AptLCEinD0%2F2XCtnu7I5Y8z8ez4BfIO7u7YO8B2gCJuI%2Fs88IMYzUJfXORHy8MuYgwJaqP6XGPoICe1R4y3IeR4bOw%2BKJE0gAyuBtybnNeT42JFGR4%3D"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a70d960e0a77618a-ORD
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '{"id":"chatcmpl-116627194be44118aa1ec48045b18a7e","object":"chat.completion","created":1798429673,"model":"deepseek-v4.1-flash-1214-uncensored","choices":[{"index":0,"message":{"role":"assistant","content":"Ruby
+        was first released in **1995**.","reasoning_content":"We need answer. User
+        asks year Ruby first released. Previous said 1995. Need concise. Mention first
+        public release 1995. Ensure correct: Ruby first released in 1995 (Ruby 0.95
+        on Dec 21, 1995? Matz started 1993, first public release 1995). Answer.","reasoning":"We
+        need answer. User asks year Ruby first released. Previous said 1995. Need
+        concise. Mention first public release 1995. Ensure correct: Ruby first released
+        in 1995 (Ruby 0.95 on Dec 21, 1995? Matz started 1993, first public release
+        1995). Answer.","reasoning_details":[{"type":"reasoning.text","text":"We need
+        answer. User asks year Ruby first released. Previous said 1995. Need concise.
+        Mention first public release 1995. Ensure correct: Ruby first released in
+        1995 (Ruby 0.95 on Dec 21, 1995? Matz started 1993, first public release 1995).
+        Answer.","format":"unknown","index":0}]},"finish_reason":"stop","logprobs":null}],"usage":{"prompt_tokens":91,"completion_tokens":80,"total_tokens":171,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":69}}}'
+  recorded_at: Mon, 28 Dec 2026 03:47:54 GMT
+recorded_with: VCR 6.4.1
