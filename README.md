@@ -38,6 +38,21 @@ RubyLLM.models.by_provider(:sidehop).each { |model| puts model.id }
 
 Some uncensored models don't support tools. `model.supports?(:function_calling)` tells you which do.
 
+### Zero data retention
+
+Send a chat only to providers that keep neither prompts nor answers:
+
+```ruby
+RubyLLM.chat(model: 'deepseek-v4.1-flash-1214-uncensored', provider: :sidehop)
+       .with_provider_options(zdr: true)
+```
+
+Most models have it. Some cost more with it, which `response.cost` doesn't include, and the rest raise an error. Details are in [Sidehop's docs](https://sidehop.com/docs/api/zero-data-retention/).
+
+### Eco
+
+Four models, including `deepseek-v4.1-flash-1214-uncensored` and `glm-5.4-uncensored`, cost 25% less with `.with_provider_options(service_tier: 'eco')`. The request may wait up to two minutes, and `response.cost` still shows the normal price. The DeepSeek one can't combine Eco with `zdr`. For large offline jobs, Sidehop's [Batch API](https://sidehop.com/docs/api/batch/) is half price; this gem doesn't use it.
+
 ## Development
 
 Put `SIDEHOP_API_KEY` in `.env`.
